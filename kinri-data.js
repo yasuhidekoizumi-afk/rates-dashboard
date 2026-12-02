@@ -1,11 +1,11 @@
-// 金利指標データ ── 自動生成 2026-12-01
+// 金利指標データ ── 自動生成 2026-12-02
 window.KINRI_DATA = {
-  updated: "2026-12-01",
-  usdjpy: "159.73",
+  updated: "2026-12-02",
+  usdjpy: "160.96",
   current: {
-    dgs10: { value: 4.94, date: "2026-11-27" },
-    dgs2:  { value: 4.69, date: "2026-11-27" },
-    fedfunds: { value: 3.88, date: "2026-10-01" },
+    dgs10: { value: 4.93, date: "2026-11-30" },
+    dgs2:  { value: 4.74, date: "2026-11-30" },
+    fedfunds: { value: 3.88, date: "2026-11-01" },
     termSpread: { value: 0.19, date: "2026-11-30" },
     creditSpread: { value: 1.56, date: "2026-11-27" },
     bei: { value: 2.15, date: "2026-11-30" },
